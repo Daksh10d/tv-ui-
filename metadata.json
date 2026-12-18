@@ -1,0 +1,6 @@
+{
+  "name": "CleanYourTV Studio",
+  "description": "Interactive CleanYourTV launcher preview, theme customizer, and Android TV debloat setup generator.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
